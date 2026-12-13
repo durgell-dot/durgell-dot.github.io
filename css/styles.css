@@ -1,0 +1,389 @@
+
+/* Pàgina Sobre mi */
+
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 30px 0;
+}
+
+.perfil-imatge {
+    flex: 1;
+}
+
+.perfil-imatge img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.perfil-text {
+    flex: 2;
+}
+
+.perfil-text h2 {
+    color: #18d26e;
+    margin-bottom: 20px;
+}
+
+.perfil-text h3 {
+    margin-top: 25px;
+}
+
+.perfil-text p {
+    line-height: 1.8;
+}
+
+
+/* Taula de competències */
+
+.competencies {
+    padding: 40px 0;
+}
+
+.competencies h2 {
+    color: #18d26e;
+    margin-bottom: 20px;
+}
+
+/* Contenidor adaptable de la taula */
+
+.taula-container {
+    overflow-x: auto;
+}
+
+/* Disseny general de la taula */
+
+.taula-competencies {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: #111111;
+}
+
+/* Capçalera de la taula */
+
+.taula-competencies th {
+    background-color: #18d26e;
+    color: black;
+    padding: 15px;
+    text-align: left;
+}
+
+/* Cel·les de la taula */
+
+.taula-competencies td {
+    padding: 15px;
+    border-bottom: 1px solid #333333;
+    color: white;
+}
+
+/* Alternar el color de les files */
+
+.taula-competencies tbody tr:nth-child(even) {
+    background-color: #1c1c1c;
+}
+
+/* Efecte al passar el ratolí */
+
+.taula-competencies tbody tr:hover {
+    background-color: #234b36;
+    transition: 0.3s;
+}
+
+/* Pàgina de projectes */
+
+.projectes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+    margin-bottom: 50px;
+}
+
+.targeta-projecte {
+    flex: 1;
+    min-width: 250px;
+    background-color: #161616;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.targeta-projecte img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.targeta-projecte h3 {
+    color: #18d26e;
+    padding: 15px;
+    font-size: 22px;
+}
+
+.targeta-projecte p {
+    padding: 0 15px 15px;
+}
+
+/* Efecte visual de les targetes */
+
+.targeta-projecte:hover {
+    transform: translateY(-5px);
+    border-color: #18d26e;
+}
+
+/* Galeria d'imatges */
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+    margin-bottom: 50px;
+}
+
+.foto-galeria {
+    flex: 1 1 250px;
+    min-width: 0;
+    max-width: 400px;
+    background-color: #161616;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.foto-galeria img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+    transition: 0.3s;
+}
+
+.foto-galeria figcaption {
+    padding: 15px;
+    text-align: center;
+    color: white;
+}
+
+/* Efectes visuals de la galeria */
+
+.foto-galeria:hover {
+    border-color: #18d26e;
+    box-shadow: 0 0 15px rgba(24, 210, 110, 0.3);
+}
+
+.foto-galeria:hover img {
+    filter: brightness(1.2);
+}
+
+
+/* Formulari de contacte */
+
+.formulari-contacte {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #161616;
+    border: 1px solid #333333;
+    border-radius: 10px;
+}
+
+.formulari-contacte h2 {
+    color: #18d26e;
+    margin-bottom: 20px;
+}
+
+.camp-formulari {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.camp-formulari label {
+    font-weight: bold;
+}
+
+/* Camps del formulari */
+
+.camp-formulari input,
+.camp-formulari textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #222222;
+    color: white;
+    border: 1px solid #555555;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.camp-formulari textarea {
+    resize: vertical;
+}
+
+/* Camp seleccionat */
+
+.camp-formulari input:focus,
+.camp-formulari textarea:focus {
+    border-color: #18d26e;
+    outline: 2px solid #18d26e;
+}
+
+/* Camp amb dades incorrectes */
+
+.camp-formulari input:user-invalid,
+.camp-formulari textarea:user-invalid {
+    border-color: #ff5555;
+}
+
+/* Botó d'enviament */
+
+.formulari-contacte button {
+    width: 100%;
+    padding: 12px;
+    background-color: #18d26e;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulari-contacte button:hover {
+    background-color: #13a854;
+}
+
+.formulari-contacte button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+/* Avís de demostració */
+
+.avis-formulari {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #bbbbbb;
+    text-align: center;
+}
+
+
+/* Disseny responsive per a tauletes */
+
+@media (max-width: 768px) {
+
+    .perfil {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .perfil-imatge {
+        width: 60%;
+    }
+
+    .projectes {
+        gap: 15px;
+    }
+
+    .targeta-projecte {
+        flex: 1 1 40%;
+        min-width: 0;
+    }
+
+    .galeria {
+        gap: 15px;
+    }
+
+    .foto-galeria {
+        flex: 1 1 40%;
+    }
+
+    .taula-competencies th,
+    .taula-competencies td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .formulari-contacte {
+        padding: 20px;
+    }
+
+}
+
+/* Disseny responsive per a mòbils */
+
+@media (max-width: 480px) {
+
+    .perfil {
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .perfil-imatge {
+        width: 90%;
+    }
+
+    .perfil-text h2 {
+        font-size: 24px;
+    }
+
+    .perfil-text p {
+        font-size: 14px;
+    }
+
+    .projectes {
+        flex-direction: column;
+    }
+
+    .targeta-projecte {
+        width: 100%;
+    }
+
+    .targeta-projecte img {
+        height: 180px;
+    }
+
+    .galeria {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .foto-galeria {
+        width: 100%;
+    }
+
+    .taula-competencies th,
+    .taula-competencies td {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .formulari-contacte {
+        padding: 15px;
+    }
+
+    .formulari-contacte h2 {
+        font-size: 22px;
+    }
+
+    .page-title .heading h1 {
+        font-size: 32px;
+    }
+
+}
+/* Format quadrat de les portades musicals */
+
+.projectes-musicals .targeta-projecte img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    display: block;
+}
